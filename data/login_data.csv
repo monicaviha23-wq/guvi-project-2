@@ -1,0 +1,4 @@
+Sl.No,Test ID,Name of Tester,Date,Test Parameter,Username,Password,Expected Status
+1,Guvi-02,Administrator,08-01-2023,Login Test with Username and Password,Admin,admin123,Valid
+2,Guvi-03,Venkat,08-01-2023,Login Test with Username and Password,manager@guvi.in,password@123,Invalid
+3,Guvi-04,Suman Gangopadhyay,08-01-2023,Login Test with Username and Password,suman@guvi.in,password@123,Invalid

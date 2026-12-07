@@ -1,0 +1,53 @@
+INFO     tests.conftest:conftest.py:16 Initializing browser: chrome
+INFO     pages.base_page:base_page.py:24 Navigating to URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+INFO     tests.test_orangehrm:test_orangehrm.py:39 Executing Guvi-02 | Username: Admin
+INFO     tests.conftest:conftest.py:34 Closing browser session.
+INFO     tests.conftest:conftest.py:16 Initializing browser: chrome
+INFO     pages.base_page:base_page.py:24 Navigating to URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+INFO     tests.test_orangehrm:test_orangehrm.py:39 Executing Guvi-03 | Username: manager@guvi.in
+INFO     tests.conftest:conftest.py:34 Closing browser session.
+INFO     tests.conftest:conftest.py:16 Initializing browser: chrome
+INFO     pages.base_page:base_page.py:24 Navigating to URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+INFO     tests.test_orangehrm:test_orangehrm.py:39 Executing Guvi-04 | Username: suman@guvi.in
+INFO     tests.conftest:conftest.py:34 Closing browser session.
+INFO     tests.conftest:conftest.py:16 Initializing browser: chrome
+INFO     pages.base_page:base_page.py:24 Navigating to URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+INFO     tests.conftest:conftest.py:34 Closing browser session.
+INFO     tests.conftest:conftest.py:16 Initializing browser: chrome
+INFO     pages.base_page:base_page.py:24 Navigating to URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+INFO     tests.conftest:conftest.py:34 Closing browser session.
+INFO     tests.conftest:conftest.py:16 Initializing browser: chrome
+INFO     pages.base_page:base_page.py:24 Navigating to URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+INFO     tests.conftest:conftest.py:34 Closing browser session.
+INFO     tests.conftest:conftest.py:16 Initializing browser: chrome
+INFO     pages.base_page:base_page.py:24 Navigating to URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+INFO     tests.conftest:conftest.py:34 Closing browser session.
+INFO     tests.conftest:conftest.py:16 Initializing browser: chrome
+INFO     pages.base_page:base_page.py:24 Navigating to URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+INFO     tests.conftest:conftest.py:34 Closing browser session.
+INFO     tests.conftest:conftest.py:16 Initializing browser: chrome
+INFO     pages.base_page:base_page.py:24 Navigating to URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+ERROR    tests.conftest:conftest.py:52 Test failed. Saved screenshot to: reports/screenshots/test_case_07_forgot_password_link.png
+INFO     tests.conftest:conftest.py:34 Closing browser session.
+INFO     tests.conftest:conftest.py:16 Initializing browser: chrome
+INFO     pages.base_page:base_page.py:24 Navigating to URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+INFO     tests.conftest:conftest.py:34 Closing browser session.
+INFO     tests.conftest:conftest.py:16 Initializing browser: chrome
+INFO     pages.base_page:base_page.py:24 Navigating to URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+ERROR    tests.conftest:conftest.py:52 Test failed. Saved screenshot to: reports/screenshots/test_case_09_assign_leave_and_verify_records.png
+INFO     tests.conftest:conftest.py:34 Closing browser session.
+INFO     tests.conftest:conftest.py:16 Initializing browser: chrome
+INFO     pages.base_page:base_page.py:24 Navigating to URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+INFO     tests.conftest:conftest.py:34 Closing browser session.
+INFO     tests.conftest:conftest.py:16 Initializing browser: chrome
+INFO     pages.base_page:base_page.py:24 Navigating to URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+INFO     tests.conftest:conftest.py:34 Closing browser session.
+INFO     tests.conftest:conftest.py:16 Initializing browser: chrome
+INFO     pages.base_page:base_page.py:24 Navigating to URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+INFO     tests.conftest:conftest.py:34 Closing browser session.
+INFO     tests.conftest:conftest.py:16 Initializing browser: chrome
+INFO     pages.base_page:base_page.py:24 Navigating to URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+INFO     tests.conftest:conftest.py:34 Closing browser session.
+INFO     tests.conftest:conftest.py:16 Initializing browser: chrome
+INFO     pages.base_page:base_page.py:24 Navigating to URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+INFO     tests.conftest:conftest.py:34 Closing browser session.
